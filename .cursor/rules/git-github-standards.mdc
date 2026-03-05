@@ -9,6 +9,7 @@ alwaysApply: true
 - Keep changes scoped, reviewable, and aligned to a single purpose.
 - Do not mix unrelated refactors, formatting churn, and feature work in one change set.
 - Prefer small, coherent commits that explain intent clearly.
+- Prefer multiple clean commits over one large catch-all commit when work naturally splits into distinct concerns.
 
 ## Commit Standards
 - Use concise commit messages that describe why the change exists, not just what changed.

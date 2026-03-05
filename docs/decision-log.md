@@ -116,3 +116,11 @@ This file records durable project decisions so settled context does not need to 
 - Why: This reduces duplication, makes future changes safer, and turns validation into a real engineering practice instead of a manual promise.
 - Alternatives considered: continuing to build directly on duplicated page-level code without tests
 - Follow-up: Expand automated coverage as real persistence, approval branching, and reusable app primitives are introduced.
+
+### D-014
+- Date: 2026-03-05
+- Status: accepted
+- Decision: Use smaller, purpose-specific commits as the default habit going forward instead of large bundled commits.
+- Why: Reviewability, rollback safety, and project clarity all improve when commits map to distinct concerns with explicit intent.
+- Alternatives considered: occasional catch-all commits for convenience
+- Follow-up: Split future work by concern whenever the changes naturally separate.

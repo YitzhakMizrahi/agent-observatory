@@ -6,6 +6,7 @@ This document sets the default expectations for commits, branches, and pull requ
 - Keep each branch and PR focused on one coherent goal.
 - Do not bundle unrelated cleanup, refactors, and feature work unless they are inseparable.
 - Prefer reviewable increments over large opaque dumps of change.
+- When a larger milestone includes multiple clear sub-parts, split them into separate commits with purpose-specific messages.
 
 ## Commit Expectations
 - Write commit messages that explain intent and value, not just file churn.
@@ -13,6 +14,7 @@ This document sets the default expectations for commits, branches, and pull requ
 - Avoid committing generated files, local scratch artifacts, or secrets.
 - If the repository develops a house style, follow it consistently.
 - Use `npm run commit:ready` as the default pre-commit local validation step.
+- Avoid "bundle commits" that combine docs, tooling, UI, refactors, and behavior changes unless that grouping is genuinely inseparable.
 
 ## Recommended Commit Shape
 - Good: `build memo route for end-to-end prototype flow`

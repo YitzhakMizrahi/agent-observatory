@@ -31,6 +31,7 @@ This document translates the collaboration workflow into day-to-day operating be
 ## Git And Review Expectations
 - Keep commits and PRs scoped to one coherent goal.
 - Prefer commit messages that explain intent and impact.
+- Split larger work into multiple small commits when the changes naturally separate by concern.
 - Surface validation performed, residual risks, and follow-up work after major changes.
 - Follow the standards in `docs/git-github-workflow.md` when preparing changes for review.
 - Default to `npm run commit:ready` before commits and `npm run push:ready` before pushes.
