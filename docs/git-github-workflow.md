@@ -13,7 +13,7 @@ This document sets the default expectations for commits, branches, and pull requ
 - Keep commits coherent enough that each one tells a clear story.
 - Avoid committing generated files, local scratch artifacts, or secrets.
 - If the repository develops a house style, follow it consistently.
-- Use `npm run commit:ready` as the default pre-commit local validation step.
+- Use `pnpm commit:ready` as the default pre-commit local validation step.
 - Avoid "bundle commits" that combine docs, tooling, UI, refactors, and behavior changes unless that grouping is genuinely inseparable.
 
 ## Recommended Commit Shape
@@ -24,7 +24,7 @@ This document sets the default expectations for commits, branches, and pull requ
 
 ## Pull Request Expectations
 - Summarize what changed and why it matters.
-- Include validation performed, such as `npm run validate`, tests, or manual flow checks.
+- Include validation performed, such as `pnpm validate`, tests, or manual flow checks.
 - Call out risk areas, follow-up work, and any deliberate scope cuts.
 - Keep the PR description understandable without forcing the reviewer to infer intent from the diff.
 - Use the repository pull request template for consistency.
@@ -32,7 +32,7 @@ This document sets the default expectations for commits, branches, and pull requ
 ## CI Expectation
 - Keep the GitHub Actions validation workflow passing.
 - Treat broken CI as a release blocker, not a cleanup task for later.
-- Use `npm run push:ready` as the default local pre-push validation step.
+- Use `pnpm push:ready` as the default local pre-push validation step.
 
 ## Git Safety
 - Do not rewrite history or use destructive commands unless explicitly requested and safe.

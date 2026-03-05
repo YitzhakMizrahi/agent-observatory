@@ -1,5 +1,6 @@
 # Dependencies
 node_modules/
+.pnpm-store/
 
 # Next.js build output
 .next/
@@ -8,6 +9,7 @@ out/
 # Logs
 *.log
 npm-debug.log*
+pnpm-debug.log*
 tsconfig.tsbuildinfo
 
 # Environment files

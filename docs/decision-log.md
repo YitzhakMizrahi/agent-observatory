@@ -124,3 +124,11 @@ This file records durable project decisions so settled context does not need to 
 - Why: Reviewability, rollback safety, and project clarity all improve when commits map to distinct concerns with explicit intent.
 - Alternatives considered: occasional catch-all commits for convenience
 - Follow-up: Split future work by concern whenever the changes naturally separate.
+
+### D-015
+- Date: 2026-03-05
+- Status: accepted
+- Decision: Standardize the project on `pnpm` instead of `npm` for local development, validation, and CI.
+- Why: The project should use one package manager consistently across lockfiles, scripts, contributor workflow, and CI to avoid drift and tool confusion.
+- Alternatives considered: continuing with `npm`, mixed package-manager usage
+- Follow-up: Keep future docs, scripts, and automation aligned with `pnpm`.

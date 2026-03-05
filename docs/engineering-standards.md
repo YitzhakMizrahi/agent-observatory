@@ -27,7 +27,7 @@ This document defines the quality bar for moving the project from prototype towa
 
 ## Validation Bar
 - After substantive changes, run relevant linting, type checks, and build verification.
-- Use `npm run validate` as the default local validation path unless a more targeted check is needed.
+- Use `pnpm validate` as the default local validation path unless a more targeted check is needed.
 - Add tests when behavior becomes important enough that regressions would be costly or embarrassing.
 - Prefer targeted tests around domain behavior, state transitions, and critical UI flows.
 - Record known risks or deferred hardening work instead of hiding it.

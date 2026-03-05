@@ -3,7 +3,7 @@
 - Explain why this change exists.
 
 ## Validation
-- [ ] `npm run validate`
+- [ ] `pnpm validate`
 - [ ] Manual flow checked if UI or behavior changed
 
 ## Risks

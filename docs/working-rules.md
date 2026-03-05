@@ -34,7 +34,7 @@ This document translates the collaboration workflow into day-to-day operating be
 - Split larger work into multiple small commits when the changes naturally separate by concern.
 - Surface validation performed, residual risks, and follow-up work after major changes.
 - Follow the standards in `docs/git-github-workflow.md` when preparing changes for review.
-- Default to `npm run commit:ready` before commits and `npm run push:ready` before pushes.
+- Default to `pnpm commit:ready` before commits and `pnpm push:ready` before pushes.
 
 ## Update Protocol
 - After important discussions, update the relevant memory docs.

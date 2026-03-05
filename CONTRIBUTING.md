@@ -7,14 +7,14 @@
 
 ## Before Commit
 ```bash
-npm run commit:ready
+pnpm commit:ready
 ```
 
 This should be the default check before creating a commit.
 
 ## Before Push
 ```bash
-npm run push:ready
+pnpm push:ready
 ```
 
 This runs the full validation path and should be the default check before pushing.
