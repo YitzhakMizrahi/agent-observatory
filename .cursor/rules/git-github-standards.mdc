@@ -1,0 +1,26 @@
+---
+description: Git, GitHub, and commit hygiene standards for the project
+alwaysApply: true
+---
+
+# Git And GitHub Standards
+
+## Branch And Change Hygiene
+- Keep changes scoped, reviewable, and aligned to a single purpose.
+- Do not mix unrelated refactors, formatting churn, and feature work in one change set.
+- Prefer small, coherent commits that explain intent clearly.
+
+## Commit Standards
+- Use concise commit messages that describe why the change exists, not just what changed.
+- Match the repository's existing commit style when one exists.
+- Do not commit generated artifacts, secrets, or noisy local-only files unless explicitly intended.
+
+## Pull Request Standards
+- Summarize user-visible impact, architectural impact, and validation performed.
+- Call out risks, deferred work, and follow-up items explicitly.
+- Keep PRs understandable without requiring the reviewer to reconstruct intent from diffs alone.
+
+## Safety
+- Do not use destructive git operations unless explicitly requested.
+- Do not amend or rewrite shared history unless explicitly requested and safe.
+- If the working tree contains unexpected user changes, stop and ask before proceeding.

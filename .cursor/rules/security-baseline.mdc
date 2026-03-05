@@ -1,0 +1,26 @@
+---
+description: Secure-by-default development standards and production security expectations
+alwaysApply: true
+---
+
+# Security Baseline
+
+## Secure By Default
+- Treat security as a baseline requirement, not a later hardening phase.
+- Prefer designs that reduce attack surface, limit trust boundaries, and make risky behavior explicit.
+- If a secure production-grade solution is deferred, record the gap and follow-up immediately.
+
+## Data And Secrets
+- Never commit secrets, tokens, credentials, or private keys.
+- Keep environment-specific values out of source control and examples unless they are clearly fake.
+- Minimize sensitive data collection, storage, and exposure in logs, UI, and client state.
+
+## App And API Practices
+- Validate inputs at trust boundaries and prefer server-side enforcement for privileged actions.
+- Use least-privilege assumptions for roles, sessions, external integrations, and future agents.
+- Handle auth, authorization, and data access as explicit architecture decisions, not incidental details.
+
+## Dependency And Review Hygiene
+- Prefer well-maintained dependencies and avoid unnecessary packages.
+- Surface security risks, missing protections, and deferred hardening work in reports and project memory.
+- Do not accept insecure shortcuts just because the current phase is "prototype."

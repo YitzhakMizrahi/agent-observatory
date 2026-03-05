@@ -1,0 +1,29 @@
+---
+description: Enterprise-quality engineering and production-readiness standards
+alwaysApply: true
+---
+
+# Engineering Quality
+
+## Production Bar
+- Prefer maintainable, typed, testable code over clever shortcuts.
+- Build for observability, failure handling, and safe iteration, not just happy-path demos.
+- Keep interfaces explicit and data models structured so later backend work is straightforward.
+
+## Implementation Standards
+- Reuse primitives before duplicating UI or business logic.
+- Name things clearly and keep modules focused on one responsibility.
+- Handle loading, empty, error, and success states for user-facing flows.
+- Treat accessibility, responsive behavior, and performance as product requirements.
+
+## Validation
+- Run relevant linting, type checks, and builds after substantive changes.
+- Add or update tests when behavior becomes important enough to regress.
+- Flag technical debt, missing coverage, and production risks instead of silently accepting them.
+
+## Security And Data Care
+- Do not commit secrets or environment-specific credentials.
+- Favor server-side boundaries, input validation, and least-privilege assumptions.
+- Minimize sensitive data in logs, client state, seeded examples, and UI surfaces.
+- Prefer secure defaults for auth, session handling, and privileged actions from the start.
+- When a production-grade concern is deferred, record it explicitly in project memory.
